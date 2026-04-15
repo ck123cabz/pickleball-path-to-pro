@@ -55,6 +55,7 @@ Major things to evaluate during demos:
 - [Paddle properties](paddle-properties.md)
 - [Paddle shape](paddle-shape.md)
 - [Spin generation](spin-generation.md)
+- [Paddle weight customization](paddle-weight-customization.md)
 - [Grip and grip modifications](grip-and-grip-modifications.md)
 
 ## Sources

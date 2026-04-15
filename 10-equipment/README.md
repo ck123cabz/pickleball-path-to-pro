@@ -12,6 +12,7 @@ This section covers equipment only where it genuinely affects play — not as a 
 - [Paddle selection](paddle-selection.md) — how to pick a paddle matched to your play style
 - [Ball types](ball-types.md) — Franklin X-40, Dura, Selkirk Pro; outdoor vs indoor
 - [Court surfaces](court-surfaces.md) — concrete, cushioned, temporary, and how they change play
+- [Paddle weight customization](paddle-weight-customization.md) — lead tape, tungsten tape, balance modification
 - [Grip and grip modifications](grip-and-grip-modifications.md) — overgrips, replacement grips, grip size
 - [Shoes](shoes.md) — lateral support, outsole compounds, court-specific designs
 
@@ -28,4 +29,4 @@ The connection runs the other way more strongly: as you develop, your equipment 
 
 ## Status
 
-All planned articles written.
+Paddle weight customization article added. All planned articles written.

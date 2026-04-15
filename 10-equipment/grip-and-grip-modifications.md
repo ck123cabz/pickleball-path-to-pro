@@ -56,6 +56,7 @@ Layer 2 doesn't interact with grip size directly, but grip reliability matters â
 
 - [Equipment README](README.md)
 - [Grip (Layer 0)](../01-mechanical-encoding/contact-mechanics/grip.md)
+- [Paddle weight customization](paddle-weight-customization.md)
 - [Paddle selection](paddle-selection.md)
 
 ## Sources

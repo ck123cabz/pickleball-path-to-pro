@@ -56,6 +56,7 @@ Layer 2 architecture is less paddle-sensitive. A tempo manipulation pattern work
 - [Paddle shape](paddle-shape.md)
 - [Paddle selection](paddle-selection.md)
 - [Spin generation](spin-generation.md)
+- [Paddle weight customization](paddle-weight-customization.md)
 - [Contact time](../01-mechanical-encoding/contact-mechanics/contact-time.md)
 
 ## Sources
