@@ -8,7 +8,7 @@ Post-purchase modification of a paddle's weight and balance using adhesive weigh
 
 Stock paddles ship with a fixed weight distribution. That distribution is a compromise designed for a broad audience. Weight customization lets a player shift the paddle's behavior to match their specific game — adding stability, increasing power, improving forgiveness, or changing the balance between hands speed and drive pace.
 
-The effect is real but bounded. Adding 0.3 oz of tape to the right location measurably changes how a paddle plays. It doesn't transform a control paddle into a power paddle, but it can push a paddle from "almost right" to "right."
+The effect is real but bounded. Adding 8–10 g of tape to the right location measurably changes how a paddle plays. It doesn't transform a control paddle into a power paddle, but it can push a paddle from "almost right" to "right."
 
 ## Materials
 
@@ -60,11 +60,11 @@ Shifts balance strongly toward the handle. Increases total weight. Effect: faste
 
 ## How much weight to add
 
-Start small. The difference between stock and 0.3 oz of added weight is noticeable after a few rallies.
+Start small. The difference between stock and 8–10 g of added weight is noticeable after a few rallies.
 
-- **0.1–0.2 oz (3–6 g).** Subtle change. Fine-tuning. Enough to notice but not enough to dramatically shift how the paddle plays.
-- **0.3–0.5 oz (8–14 g).** Meaningful change. This range visibly alters swing weight and/or balance. Most customizations land here.
-- **0.5+ oz (14+ g).** Major change. Can fundamentally shift the paddle's character. Risk of exceeding comfortable weight range or creating a paddle that feels sluggish.
+- **3–6 g.** Subtle change. Fine-tuning. Enough to notice but not enough to dramatically shift how the paddle plays.
+- **8–14 g.** Meaningful change. This range visibly alters swing weight and/or balance. Most customizations land here.
+- **14+ g.** Major change. Can fundamentally shift the paddle's character. Risk of exceeding comfortable weight range or creating a paddle that feels sluggish.
 
 General guideline: if the paddle feels noticeably heavy when picking it up, you've probably added too much. Weight should be felt in the swing, not in the hand.
 
@@ -89,7 +89,7 @@ The key principle: make one change, give it time to encode, then evaluate. Playe
 
 **Adding weight without a reason.** Weight customization should fix a specific problem. "Pros add weight so I should too" leads to paddle setups that don't match the player's game.
 
-**Too much weight.** Heavy paddles cause arm fatigue over long sessions. Fatigue degrades Layer 0 execution far more than an extra 0.2 oz of head weight improves it. Total paddle weight above 8.8-9.0 oz becomes problematic for most players.
+**Too much weight.** Heavy paddles cause arm fatigue over long sessions. Fatigue degrades Layer 0 execution far more than an extra 5 g of head weight improves it. Total paddle weight above 250–255 g becomes problematic for most players.
 
 **Constant tinkering.** Every tape change resets Layer 0 encoding. Players who adjust weight weekly never fully adapt to any configuration. Commit to a setup for at least a month before changing it.
 
