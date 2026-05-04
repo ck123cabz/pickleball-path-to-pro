@@ -49,6 +49,7 @@ Grip pressure can be trained through exaggerated contrast. Drill a dink with ext
 ## Cross-links
 
 - [Layer 0 — Mechanical Encoding](../README.md)
+- [Grip pressure system](grip-pressure-system.md) — an actionable in-match system for the pressure modulation discussed above
 - [Paddle face](paddle-face.md)
 - [Dink](../strokes/dink.md) — grip pressure's biggest test
 - [Reset](../strokes/reset.md)

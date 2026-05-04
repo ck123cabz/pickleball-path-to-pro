@@ -7,6 +7,7 @@ Each stroke in `../strokes/` has its own version of these settings; this folder 
 ## Articles
 
 - [Grip](grip.md) — how the hand holds the paddle, grip pressure, grip types
+- [Grip pressure system](grip-pressure-system.md) — an in-match mental model for grip pressure
 - [Paddle face](paddle-face.md) — face angle at contact and its effect on trajectory
 - [Contact point](contact-point.md) — where the ball meets the paddle relative to the body
 - [Swing path](swing-path.md) — the arc the paddle travels through contact
